@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>STORY TITLE HERE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- This page leads to pg02 or pg03 -->
+
+  <img src="pg01.jpg" alt="Image for page 1">
+
+  <h1>PAGE TITLE HERE</h1>
+  <p>WRITE THE STORY FOR THIS PAGE HERE.</p>
+
+  <div class="choices">
+    <a href="pg02.html">CHOICE 1 TEXT</a>
+    <a href="pg03.html">CHOICE 2 TEXT</a>
+  </div>
+
+</body>
+</html>
